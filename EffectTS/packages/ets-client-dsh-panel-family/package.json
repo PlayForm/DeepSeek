@@ -45,7 +45,7 @@
 		"@types/node": "26.6.11",
 		"@types/react": "19.3.3",
 		"react": "19.3.1",
-		"tsc-alias": "1.9.10",
+		"tsc-alias": "1.9.11",
 		"typescript": "7.0.2"
 	},
 	"publishConfig": {
