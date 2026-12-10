@@ -28,7 +28,7 @@
 		"prepublishOnly": "sh Source/prepublishOnly.sh"
 	},
 	"dependencies": {
-		"effect": "4.2.0"
+		"effect": "4.2.1"
 	},
 	"devDependencies": {
 		"@deepseek-ai/cordis": "4.1.0",
