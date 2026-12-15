@@ -31,7 +31,7 @@
 		"@prettier/plugin-oxc": "0.2.4",
 		"@prettier/plugin-php": "0.26.0",
 		"@prettier/plugin-ruby": "4.0.4",
-		"@trivago/prettier-plugin-sort-imports": "6.1.0",
+		"@trivago/prettier-plugin-sort-imports": "7.0.0",
 		"@vue/compiler-sfc": "3.5.47",
 		"prettier": "3.10.2",
 		"prettier-plugin-astro": "1.1.2",
@@ -48,7 +48,7 @@
 		"prettier-plugin-svelte": "4.2.0",
 		"prettier-plugin-tailwindcss": "0.8.1",
 		"prettier-plugin-toml": "4.1.0",
-		"sass-embedded": "1.108.2",
+		"sass-embedded": "1.109.0",
 		"tailwindcss": "4.3.3",
 		"turbo": "2.11.14"
 	},
