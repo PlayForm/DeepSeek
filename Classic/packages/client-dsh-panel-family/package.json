@@ -43,7 +43,7 @@
 		"@playform/lib-dsh-bundle": "0.2.1",
 		"@playform/style-dsh-material": "0.2.1",
 		"@types/node": "26.6.12",
-		"@types/react": "19.3.3",
+		"@types/react": "19.3.4",
 		"react": "19.3.1",
 		"tsc-alias": "1.9.12",
 		"typescript": "7.0.2"
