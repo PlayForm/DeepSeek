@@ -39,7 +39,7 @@
 	"devDependencies": {
 		"@deepseek-ai/cordis": "4.2.0",
 		"@deepseek-ai/dsh-client-ui-primitives": "0.2.2-rc.5",
-		"@deepseek-ai/schemastery": "3.20.0",
+		"@deepseek-ai/schemastery": "3.20.1",
 		"@playform/build": "0.3.6",
 		"@playform/lib-dsh-bundle": "0.2.1",
 		"@playform/plugin-dsh-cost": "0.2.1",
