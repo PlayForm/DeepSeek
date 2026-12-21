@@ -43,7 +43,7 @@
 		"@deepseek-ai/dsh-fs": "0.2.1-rc.5",
 		"@deepseek-ai/dsh-sandbox": "0.2.1-rc.5",
 		"@deepseek-ai/dsh-subprocess": "0.2.1-rc.5",
-		"@deepseek-ai/schemastery": "3.20.0",
+		"@deepseek-ai/schemastery": "3.20.1",
 		"@playform/build": "0.3.6",
 		"@types/node": "26.6.12",
 		"tsc-alias": "1.9.12",
