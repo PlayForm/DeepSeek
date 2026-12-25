@@ -30,7 +30,7 @@
 	},
 	"dependencies": {
 		"esbuild": "0.28.2",
-		"sass-embedded": "2.2.0"
+		"sass-embedded": "2.3.0"
 	},
 	"devDependencies": {
 		"@playform/build": "0.3.6",
